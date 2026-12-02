@@ -33,9 +33,9 @@ Recent and past upstream contributions:
 #### Latest articles
 
 <!-- articles:start -->
+- [Moving Claude Code Sessions Between a Mac and a Linux Box](https://feniix-hq.net/blog/claude-sync/)
 - [Fix the Query Before the Reranker](https://feniix-hq.net/blog/fix-the-query-before-the-reranker/)
 - [Going Back to Hindsight&apos;s Default Reranker](https://feniix-hq.net/blog/back-to-the-default-reranker/)
-- [Ranking a Backlog with Jev](https://feniix-hq.net/blog/ranking-a-backlog-with-jev/)
 <!-- articles:end -->
 
 All articles: [feniix-hq.net/blog](https://feniix-hq.net/blog/) ·
